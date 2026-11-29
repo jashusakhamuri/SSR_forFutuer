@@ -15,14 +15,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const waBtn = document.getElementById("contactWhatsAppDirect");
   const waNumberDisplay = document.getElementById("contactWhatsAppDisplay");
   const emailDisplay = document.getElementById("contactEmailDisplay");
+  const emailLink = document.getElementById("contactEmailLink");
   const hoursDisplay = document.getElementById("contactHoursDisplay");
 
   if (waBtn) waBtn.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}`;
   if (waNumberDisplay) waNumberDisplay.textContent = SITE_CONFIG.whatsappDisplayNumber;
-  if (emailDisplay) {
-    emailDisplay.textContent = SITE_CONFIG.supportEmail;
-    emailDisplay.href = `mailto:${SITE_CONFIG.supportEmail}`;
-  }
+  if (emailDisplay) emailDisplay.textContent = SITE_CONFIG.supportEmail;
+  if (emailLink) emailLink.href = `mailto:${SITE_CONFIG.supportEmail}`;
   if (hoursDisplay) hoursDisplay.textContent = SITE_CONFIG.businessHours;
 
   // Contact Quick Message Form

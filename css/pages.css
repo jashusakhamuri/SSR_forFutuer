@@ -1548,6 +1548,27 @@
   border-radius: 999px;
 }
 
+.contact-channel-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.contact-channel-icon {
+  width: 1.1rem;
+  height: 1.1rem;
+  flex: 0 0 auto;
+}
+
+.contact-email-link {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
 @media (max-width: 760px) {
   .home-page .hero-section {
     min-height: 0;
@@ -1575,6 +1596,8 @@
 
   .home-page .hero-orbit-card {
     right: -1rem;
+    top: -0.5rem;
+    bottom: auto;
   }
 
   .home-origin-grid {
