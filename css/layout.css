@@ -563,22 +563,17 @@
   margin-bottom: var(--space-4);
 }
 
-.whatsapp-badge-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-2);
-  background-color: #25D366;
-  color: var(--color-white);
-  padding: 0.65rem 1.1rem;
-  border-radius: var(--radius-sm);
-  font-size: var(--text-xs);
-  font-weight: 700;
-  margin-bottom: var(--space-4);
-  transition: background-color var(--transition-fast);
+.footer-contact-link {
+  display: block;
+  width: fit-content;
+  margin-bottom: var(--space-2);
+  color: #F2D48E;
+  font-size: var(--text-sm);
+  text-decoration: underline;
 }
 
-.whatsapp-badge-btn:hover {
-  background-color: #1DA851;
+.footer-contact-link:hover {
+  color: var(--color-white);
 }
 
 .footer-meta-item {
