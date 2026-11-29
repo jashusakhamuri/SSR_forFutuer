@@ -373,6 +373,32 @@
   color: var(--color-chilli-red);
 }
 
+@media (max-width: 639px) {
+  .contact-float {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .contact-float-trigger {
+    width: 56px;
+    height: 56px;
+    min-height: 56px;
+    justify-content: center;
+    padding: 0;
+    border-radius: 50%;
+  }
+
+  .contact-float-trigger svg {
+    display: block;
+    width: 28px;
+    height: 28px;
+  }
+
+  .contact-float-trigger span {
+    display: none;
+  }
+}
+
 .footer-social-row[hidden] {
   display: none;
 }
